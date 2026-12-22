@@ -184,19 +184,31 @@
 					</p>
 				{/each}
 			</div>
-			<div class="mt-[55px] max-w-[590px] border-t border-[#1b1b1b] pt-[14px]">
+			<div class="mt-[55px] border-t border-[#1b1b1b] pt-[14px]">
 				<div class="mb-3 flex justify-between font-mono text-[10px] tracking-[0.1em] uppercase">
 					<span>{t.info.watchLabel}</span><span>{t.info.bandName}</span>
 				</div>
-				<div class="aspect-video overflow-hidden rounded-xl bg-[#202020]">
-					<iframe
-						class="size-full"
-						src="https://www.youtube-nocookie.com/embed/3IUXNp5WGWA?rel=0&modestbranding=1"
-						title={t.info.videoTitle}
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						referrerpolicy="strict-origin-when-cross-origin"
-						allowfullscreen
-					></iframe>
+				<div class="grid grid-cols-2 gap-10 max-[1024px]:grid-cols-1">
+					<div class="aspect-video overflow-hidden rounded-xl bg-[#202020]">
+						<iframe
+							class="size-full"
+							src="https://www.youtube-nocookie.com/embed/GwoRu89oEhM?rel=0&modestbranding=1"
+							title={t.info.videoTitle}
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+							referrerpolicy="strict-origin-when-cross-origin"
+							allowfullscreen
+						></iframe>
+					</div>
+					<div class="aspect-video overflow-hidden rounded-xl bg-[#202020]">
+						<iframe
+							class="size-full"
+							src="https://www.youtube-nocookie.com/embed/3IUXNp5WGWA?rel=0&modestbranding=1"
+							title={t.info.videoTitle}
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+							referrerpolicy="strict-origin-when-cross-origin"
+							allowfullscreen
+						></iframe>
+					</div>
 				</div>
 			</div>
 		</div>
