@@ -381,11 +381,11 @@
 					</p>
 				{/if}
 				{#if previewPhoto.credit}
-					<div
-						class="mt-3 max-w-xl border border-white/15 bg-black/60 px-4 py-2 text-center font-mono text-[11px] tracking-[0.06em] text-neutral-300"
+					<p
+						class="mt-3 max-w-xl self-start text-left font-mono text-[11px] tracking-[0.06em] text-neutral-300"
 					>
 						{previewPhoto.credit}
-					</div>
+					</p>
 				{/if}
 			</div>
 		</div>

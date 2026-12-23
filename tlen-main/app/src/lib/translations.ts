@@ -138,31 +138,31 @@ export const translations: Record<Language, TranslationDictionary> = {
 				{
 					src: '/shows-gallery-1.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Photo: Filip Filchev',
 					class: 'col-start-1 row-start-1'
 				},
 				{
 					src: '/gallery-2.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Photo: Stefan Ivanov',
 					class: 'col-start-2 row-span-2 row-start-1'
 				},
 				{
 					src: '/gallery-3.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Photo: Stefan Ivanov',
 					class: 'col-start-1 row-start-2'
 				},
 				{
 					src: '/gallery-4.jpg',
 					alt: '',
-					credit: '',
+					credit: 'Photo: Viktor Valchev',
 					class: 'col-start-1 row-start-3'
 				},
 				{
 					src: '/gallery-description-6.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Photo: Ivan Petrov',
 					class: 'col-start-2 row-start-3'
 				}
 			]
@@ -246,31 +246,31 @@ export const translations: Record<Language, TranslationDictionary> = {
 				{
 					src: '/shows-gallery-1.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Снимка: Филип Филчев',
 					class: 'col-start-1 row-start-1'
 				},
 				{
 					src: '/gallery-2.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Снимка: Стефан Иванов',
 					class: 'col-start-2 row-span-2 row-start-1'
 				},
 				{
 					src: '/gallery-3.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Снимка: Стефан Иванов',
 					class: 'col-start-1 row-start-2'
 				},
 				{
 					src: '/gallery-4.jpg',
 					alt: '',
-					credit: '',
+					credit: 'Снимка: Виктор Вълчев',
 					class: 'col-start-1 row-start-3'
 				},
 				{
 					src: '/gallery-description-6.jpeg',
 					alt: '',
-					credit: '',
+					credit: 'Снимка: Иван Петров',
 					class: 'col-start-2 row-start-3'
 				}
 			]
