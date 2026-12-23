@@ -10,6 +10,7 @@ export interface Show {
 export interface PhotoItem {
 	src: string;
 	alt: string;
+	credit?: string;
 	class: string;
 }
 
@@ -137,26 +138,31 @@ export const translations: Record<Language, TranslationDictionary> = {
 				{
 					src: '/shows-gallery-1.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-1 row-start-1'
 				},
 				{
 					src: '/gallery-2.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-2 row-span-2 row-start-1'
 				},
 				{
 					src: '/gallery-3.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-1 row-start-2'
 				},
 				{
 					src: '/gallery-4.jpg',
 					alt: '',
+					credit: '',
 					class: 'col-start-1 row-start-3'
 				},
 				{
 					src: '/gallery-description-6.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-2 row-start-3'
 				}
 			]
@@ -240,26 +246,31 @@ export const translations: Record<Language, TranslationDictionary> = {
 				{
 					src: '/shows-gallery-1.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-1 row-start-1'
 				},
 				{
 					src: '/gallery-2.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-2 row-span-2 row-start-1'
 				},
 				{
 					src: '/gallery-3.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-1 row-start-2'
 				},
 				{
 					src: '/gallery-4.jpg',
 					alt: '',
+					credit: '',
 					class: 'col-start-1 row-start-3'
 				},
 				{
 					src: '/gallery-description-6.jpeg',
 					alt: '',
+					credit: '',
 					class: 'col-start-2 row-start-3'
 				}
 			]

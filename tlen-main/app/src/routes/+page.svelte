@@ -371,7 +371,7 @@
 				<img
 					src={previewPhoto.src}
 					alt={previewPhoto.alt}
-					class="max-h-[80vh] max-w-[90vw] border border-white/20 object-contain shadow-2xl"
+					class="max-h-[75vh] max-w-[90vw] border border-white/20 object-contain shadow-2xl"
 				/>
 				{#if previewPhoto.alt}
 					<p
@@ -379,6 +379,13 @@
 					>
 						{previewPhoto.alt}
 					</p>
+				{/if}
+				{#if previewPhoto.credit}
+					<div
+						class="mt-3 max-w-xl border border-white/15 bg-black/60 px-4 py-2 text-center font-mono text-[11px] tracking-[0.06em] text-neutral-300"
+					>
+						{previewPhoto.credit}
+					</div>
 				{/if}
 			</div>
 		</div>
