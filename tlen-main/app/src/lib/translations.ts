@@ -111,22 +111,10 @@ export const translations: Record<Language, TranslationDictionary> = {
 			ticketsBtn: 'Tickets',
 			shows: [
 				{
-					date: '14.10.2026',
+					date: '13.3.2027',
 					city: 'Sofia',
-					venue: 'SoAlive Music Conference — Soda Bar',
-					ticketUrl: 'https://bilet.bg'
-				},
-				{
-					date: '22.11.2026',
-					city: 'Sofia',
-					venue: 'Mixtape Side-B — w/ Plattenbau',
-					ticketUrl: 'https://bilet.bg/bg/events/plattenbau-tlen-evitceles-live-in-sofia-8690'
-				},
-				{
-					date: '27.11.2026',
-					city: 'Sofia',
-					venue: 'Toplocentrala — w/ TDK',
-					ticketUrl: 'https://bilet.bg/bg/events/tdk-i-tlen-na-zhivo-8888-8888'
+					venue: 'Sun Nayave Album Promo - House of Culture "Sredets"',
+					ticketUrl: 'https://bilet.bg/bg/events/tlen-sun-naave-album-promo-9522?utm_id=97760_v0_s00_e0_tv6'
 				}
 			]
 		},
@@ -136,10 +124,34 @@ export const translations: Record<Language, TranslationDictionary> = {
 			closePreview: 'Close preview',
 			items: [
 				{
+					src: '/gallery-5.jpg',
+					alt: '',
+					credit: 'Photo: tihtrud',
+					class: 'aspect-[3/2]'
+				},
+				{
+					src: '/gallery-6.jpg',
+					alt: '',
+					credit: 'Photo: tihtrud',
+					class: 'aspect-[3/2]'
+				},
+				{
+					src: '/gallery-7.jpg',
+					alt: '',
+					credit: 'Photo: tihtrud',
+					class: 'aspect-[3/2]'
+				},
+				{
+					src: '/gallery-description-6.jpeg',
+					alt: '',
+					credit: 'Photo: Ivan Petrov',
+					class: 'col-start-1 row-start-1'
+				},
+				{
 					src: '/shows-gallery-1.jpeg',
 					alt: '',
 					credit: 'Photo: Filip Filchev',
-					class: 'col-start-1 row-start-1'
+					class: 'col-start-2 row-start-3'
 				},
 				{
 					src: '/gallery-2.jpeg',
@@ -158,12 +170,6 @@ export const translations: Record<Language, TranslationDictionary> = {
 					alt: '',
 					credit: 'Photo: Viktor Valchev',
 					class: 'col-start-1 row-start-3'
-				},
-				{
-					src: '/gallery-description-6.jpeg',
-					alt: '',
-					credit: 'Photo: Ivan Petrov',
-					class: 'col-start-2 row-start-3'
 				}
 			]
 		},
@@ -219,22 +225,10 @@ export const translations: Record<Language, TranslationDictionary> = {
 			ticketsBtn: 'Билети',
 			shows: [
 				{
-					date: '14.10.2026',
+					date: '13.3.2027',
 					city: 'София',
-					venue: 'SoAlive Музикална конференция — Soda Bar',
-					ticketUrl: 'https://bilet.bg'
-				},
-				{
-					date: '22.11.2026',
-					city: 'София',
-					venue: 'Mixtape Side-B — с Plattenbau',
-					ticketUrl: 'https://bilet.bg/bg/events/plattenbau-tlen-evitceles-live-in-sofia-8690'
-				},
-				{
-					date: '27.11.2026',
-					city: 'София',
-					venue: 'Топлоцентрала — с TDK',
-					ticketUrl: 'https://epaygo.bg'
+					venue: 'Сън Наяве Промо - "Дом на културата „Средец“',
+					ticketUrl: 'https://bilet.bg/bg/events/tlen-sun-naave-album-promo-9522?utm_id=97760_v0_s00_e0_tv6'
 				}
 			]
 		},
@@ -244,10 +238,34 @@ export const translations: Record<Language, TranslationDictionary> = {
 			closePreview: 'Затвори прегледа',
 			items: [
 				{
+					src: '/gallery-5.jpg',
+					alt: '',
+					credit: 'Photo: tihtrud',
+					class: 'aspect-[3/2]'
+				},
+				{
+					src: '/gallery-6.jpg',
+					alt: '',
+					credit: 'Снимка: tihtrud',
+					class: 'aspect-[3/2]'
+				},
+				{
+					src: '/gallery-7.jpg',
+					alt: '',
+					credit: 'Снимка: tihtrud',
+					class: 'aspect-[3/2]'
+				},
+				{
+					src: '/gallery-description-6.jpeg',
+					alt: '',
+					credit: 'Снимка: Иван Петров',
+					class: 'col-start-1 row-start-1'
+				},
+				{
 					src: '/shows-gallery-1.jpeg',
 					alt: '',
 					credit: 'Снимка: Филип Филчев',
-					class: 'col-start-1 row-start-1'
+					class: 'col-start-2 row-start-3'
 				},
 				{
 					src: '/gallery-2.jpeg',
@@ -266,12 +284,6 @@ export const translations: Record<Language, TranslationDictionary> = {
 					alt: '',
 					credit: 'Снимка: Виктор Вълчев',
 					class: 'col-start-1 row-start-3'
-				},
-				{
-					src: '/gallery-description-6.jpeg',
-					alt: '',
-					credit: 'Снимка: Иван Петров',
-					class: 'col-start-2 row-start-3'
 				}
 			]
 		},

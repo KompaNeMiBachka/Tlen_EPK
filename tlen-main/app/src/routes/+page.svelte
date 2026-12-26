@@ -189,6 +189,16 @@
 					<span>{t.info.watchLabel}</span><span>{t.info.bandName}</span>
 				</div>
 				<div class="grid grid-cols-2 gap-10 max-[1024px]:grid-cols-1">
+					<div class="col-span-2 aspect-video overflow-hidden rounded-xl bg-[#202020] max-[1024px]:col-span-1">
+						<iframe
+							class="size-full"
+							src="https://www.youtube-nocookie.com/embed/QAfNBRKqAPw?rel=0&modestbranding=1"
+							title={language === 'bg' ? 'Тлен — искам (Live at Toplocentrala)' : 'Tlen — искам (Live at Toplocentrala)'}
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+							referrerpolicy="strict-origin-when-cross-origin"
+							allowfullscreen
+						></iframe>
+					</div>
 					<div class="aspect-video overflow-hidden rounded-xl bg-[#202020]">
 						<iframe
 							class="size-full"
@@ -221,7 +231,7 @@
 		<div class="font-mono text-[10px] tracking-[0.1em] uppercase">{t.live.sectionNumber}</div>
 		<!-- Grid layout that prevents text overlapping across all viewports -->
 		<div
-			class="grid grid-cols-[minmax(280px,0.85fr)_1.15fr] gap-10 max-[1024px]:grid-cols-1 max-[1024px]:gap-8"
+			class="grid grid-cols-[minmax(280px,0.85fr)_1.15fr] items-center gap-10 max-[1024px]:grid-cols-1 max-[1024px]:gap-8"
 		>
 			<h2
 				class="m-0 text-[clamp(36px,4.6vw,72px)] leading-[0.98] tracking-tight break-words whitespace-pre-line max-[700px]:text-[48px]"
@@ -277,10 +287,29 @@
 				{t.photos.heading}
 			</h2>
 		</div>
+		<div class="grid grid-cols-3 gap-[3px] max-[700px]:grid-cols-1">
+			{#each t.photos.items.slice(0, 3) as photo}
+				<figure class={`m-0 overflow-hidden bg-[#252525] max-[700px]:aspect-[4/3] ${photo.class}`}>
+					<button
+						type="button"
+						class="group relative block size-full cursor-pointer text-left focus:ring-1 focus:ring-white/60 focus:outline-none"
+						onclick={() => openPhotoPreview(photo)}
+						aria-label={photo.alt}
+					>
+						<img
+							class="size-full object-cover contrast-110 grayscale transition duration-700 group-hover:scale-[1.035] group-hover:contrast-125"
+							src={photo.src}
+							alt={photo.alt}
+							loading="lazy"
+						/>
+					</button>
+				</figure>
+			{/each}
+		</div>
 		<div
-			class="grid grid-cols-[59%_41%] grid-rows-[31vw_31vw_35vw] gap-[3px] max-[700px]:grid-cols-1 max-[700px]:grid-rows-none"
+			class="mt-[3px] grid grid-cols-[59%_41%] grid-rows-[31vw_31vw_35vw] gap-[3px] max-[700px]:grid-cols-1 max-[700px]:grid-rows-none"
 		>
-			{#each t.photos.items as photo}
+			{#each t.photos.items.slice(3) as photo}
 				<figure
 					class={`m-0 overflow-hidden bg-[#252525] max-[700px]:!col-start-1 max-[700px]:!row-auto max-[700px]:aspect-[4/3] ${photo.class}`}
 				>
